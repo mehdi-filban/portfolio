@@ -34,8 +34,8 @@ export const translations = {
         "Zustand",
       ],
       stats: [
-        { value: "4+", label: "Years Experience" },
-        { value: "5+", label: "Projects Built" },
+        { value: "5+", label: "Years Experience" },
+        { value: "7+", label: "Projects Built" },
         { value: "UI", label: "Architecture Focus" },
       ],
       codeTitle: "portfolio.jsx",
@@ -45,7 +45,7 @@ export const translations = {
       badge: "About Me",
       title: "Clean UI, strong structure, and frontend code built to scale.",
       paragraphs: [
-        "I’m Mehdi Filban, a Front-End Engineer with 4+ years of experience building real-world web applications with React and modern JavaScript.",
+        "I’m Mehdi Filban, a Front-End Engineer with 5+ years of experience building real-world web applications with React and modern JavaScript.",
         "For me, frontend is not just about making things look good. I care about how components are structured, how state is managed, and how smooth the experience feels for the user.",
         "I work with React, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST APIs, gRPC, and modern UI patterns like shadcn/ui-style component systems.",
       ],
@@ -56,8 +56,8 @@ export const translations = {
         "Performance-focused UI development",
       ],
       metrics: [
-        { value: "4+", label: "Years of experience" },
-        { value: "5+", label: "Projects built" },
+        { value: "5+", label: "Years of experience" },
+        { value: "7+", label: "Projects built" },
         { value: "REST", label: "API integration" },
         { value: "gRPC", label: "Communication layer" },
       ],
@@ -193,8 +193,8 @@ export const translations = {
         "توسعه UI با تمرکز روی عملکرد",
       ],
       metrics: [
-        { value: "4+", label: "سال تجربه" },
-        { value: "5+", label: "پروژه ساخته‌شده" },
+        { value: "5+", label: "سال تجربه" },
+        { value: "7+", label: "پروژه ساخته‌شده" },
         { value: "REST", label: "اتصال به API" },
         { value: "gRPC", label: "لایه ارتباطی" },
       ],
